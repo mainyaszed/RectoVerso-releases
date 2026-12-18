@@ -8,13 +8,18 @@ Print front and back (recto verso), step by step, on a printer without automatic
 - **Imprimer tout** prints every recto, tells you exactly how to put the pile back, then prints every verso.
 - Fast on host-based printers: pages are prepared ahead, in black and white at 600 dpi, on several cores.
 - A 2-sheet test teaches it how your printer feeds paper (once).
-- Updates itself from this page.
+- Two photos on one side, each filling its half; ⇅ swaps them.
+- Guided recovery when paper, toner or a jam stops a job.
+- Updates itself from this page (at start, or every 6 hours), and goes back to the previous version if a new one fails to start.
 
 ## Install
 
-1. Download `RectoVerso-X.Y.Z.zip` from the latest release (on the right: **Releases**).
-2. Unzip it anywhere (for example on the Desktop). Keep `RectoVerso.exe` and `pdfium.dll` together.
-3. Double-click `RectoVerso.exe`. The French guide is in `LISEZMOI.txt`.
+1. Download **`RectoVerso-Setup.exe`** from the [latest release](https://github.com/mainyaszed/RectoVerso-releases/releases/latest).
+2. Double-click it. It installs for your user (no administrator), adds a **Recto Verso** icon on the Desktop and in
+   the Start menu, and opens the app. Uninstall: Settings → Apps → Recto Verso.
+
+Without installing: download `RectoVerso-X.Y.Z.zip`, unzip it anywhere, keep `RectoVerso.exe` and `pdfium.dll`
+together, double-click `RectoVerso.exe`. The French guide is in `LISEZMOI.txt`.
 
 Windows SmartScreen may warn about an unknown program the first time: **More info → Run anyway**.
 
